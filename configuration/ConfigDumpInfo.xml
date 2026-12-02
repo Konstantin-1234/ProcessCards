@@ -113,7 +113,7 @@
 			<Metadata name="ChartOfCharacteristicTypes._ВидыРеквизитов.Attribute.ТипЗначения_ПВХ" id="c3cea422-e6bf-445b-adc9-549b5254e952"/>
 		</Metadata>
 		<Metadata name="ChartOfCharacteristicTypes._ВидыРеквизитов.Form.ФормаЭлемента" id="032c11f1-9caa-4c84-a3ef-1daaaff69eae" configVersion="f65261e992ac4267d4c65b3f9835b48363f433d7"/>
-		<Metadata name="ChartOfCharacteristicTypes._ВидыРеквизитов.Form.ФормаЭлемента.Form" id="032c11f1-9caa-4c84-a3ef-1daaaff69eae.0" configVersion="6fd43fadad1271dffa2266ab6ac10ca525330300"/>
+		<Metadata name="ChartOfCharacteristicTypes._ВидыРеквизитов.Form.ФормаЭлемента.Form" id="032c11f1-9caa-4c84-a3ef-1daaaff69eae.0" configVersion="95bbcc0bf1d64e1c6bd2c69c5db24cd5d026bca2"/>
 		<Metadata name="ChartOfCharacteristicTypes._ВидыРеквизитов.Predefined" id="83b3c809-34db-4482-b21e-e527470ca783.7" configVersion="e2e6e4a65d268aa30222489823abc50340ff05e2"/>
 		<Metadata name="ChartOfCharacteristicTypes._ТипыЗначений" id="1f165959-423d-47cb-b188-32cf72567f60" configVersion="42dea0a6eec699c70a406f170a35c497541ca5d5">
 			<Metadata name="ChartOfCharacteristicTypes._ТипыЗначений.Attribute.ЭтоСписок" id="7aa3ef29-2cb7-4f43-addb-b3e35096af4f"/>
@@ -257,7 +257,7 @@
 			<Metadata name="InformationRegister._СостояниеКарточек.Dimension.УИД_Элемента" id="7708aca3-792c-45ea-b655-4e68b94358bf"/>
 			<Metadata name="InformationRegister._СостояниеКарточек.Resource.ЗначениеАктивно" id="aff3cc21-0eaf-4072-bab6-d7f9952f23e1"/>
 		</Metadata>
-		<Metadata name="InformationRegister._СостояниеКарточек.ManagerModule" id="038a7065-b245-4b7c-9603-dec345000a88.2" configVersion="8cad3d8729c1fe596e4901a9cdef83713a80830a"/>
+		<Metadata name="InformationRegister._СостояниеКарточек.ManagerModule" id="038a7065-b245-4b7c-9603-dec345000a88.2" configVersion="545292a47108ffe983b65b12b7f766820f6df2c0"/>
 		<Metadata name="InformationRegister._СостояниеКарточек.RecordSetModule" id="038a7065-b245-4b7c-9603-dec345000a88.1" configVersion="d60d2a8ece1961225d4e546fe948707cbaa8d897"/>
 		<Metadata name="InformationRegister._СостояниеКарточек.Template._СтарыйМодульРС_РеквизитыКарточек_Рабочий" id="61e4af2b-fe7c-4cc5-8933-179373f59ebc" configVersion="1892743448d488f5c92c83228eea9f8bafd41397"/>
 		<Metadata name="InformationRegister._СостояниеКарточек.Template._СтарыйМодульРС_РеквизитыКарточек_Рабочий.Template" id="61e4af2b-fe7c-4cc5-8933-179373f59ebc.0" configVersion="c5bffd3382a1203a3d19901cd605cb6fcf1dcc75"/>

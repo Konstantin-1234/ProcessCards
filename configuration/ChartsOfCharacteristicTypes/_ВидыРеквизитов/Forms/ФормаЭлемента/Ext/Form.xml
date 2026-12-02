@@ -52,6 +52,8 @@
 			<ChildItems>
 				<InputField name="ТипЗначения_ПВХ" id="29">
 					<DataPath>Объект.ТипЗначения_ПВХ</DataPath>
+					<Width>20</Width>
+					<HorizontalStretch>false</HorizontalStretch>
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 					<ContextMenu name="ТипЗначения_ПВХКонтекстноеМеню" id="30"/>
 					<ExtendedTooltip name="ТипЗначения_ПВХРасширеннаяПодсказка" id="31"/>
@@ -68,12 +70,15 @@
 						</v8:item>
 					</Title>
 					<EditMode>EnterOnInput</EditMode>
+					<Width>40</Width>
+					<HorizontalStretch>false</HorizontalStretch>
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 					<ContextMenu name="ВидКарточкиКонтекстноеМеню" id="17"/>
 					<ExtendedTooltip name="ВидКарточкиРасширеннаяПодсказка" id="18"/>
 				</InputField>
 				<LabelField name="ТипЗначения" id="10">
 					<DataPath>Объект.ValueType</DataPath>
+					<Visible>false</Visible>
 					<TitleLocation>None</TitleLocation>
 					<EditMode>EnterOnInput</EditMode>
 					<Width>28</Width>

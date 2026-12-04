@@ -137,7 +137,17 @@
 		<Metadata name="CommonModule.pc_РегламентныеЗадания" id="30815fb9-618c-49d4-ad09-4e81dfdc6d22" configVersion="dd621dd98908428736e327531b48b98d2a6b9294"/>
 		<Metadata name="CommonModule.pc_РегламентныеЗадания.Module" id="30815fb9-618c-49d4-ad09-4e81dfdc6d22.0" configVersion="308436c10c02f8c10b01fd9c4be6fb71ff5de4a5"/>
 		<Metadata name="CommonModule.ПользователиКлиент" id="28f16ceb-254a-4321-a3c9-6ba657290a44" configVersion="b6b009672a34888433ab492701b35f9c7a79c518"/>
-		<Metadata name="Configuration.КарточкиДанных" id="06c2b78d-103d-482e-8d28-6a3cab3f4a4e" configVersion="835705f3c77dcb5393884a044ea9c9843c00e6d2"/>
+		<Metadata name="Configuration.КарточкиДанных" id="06c2b78d-103d-482e-8d28-6a3cab3f4a4e" configVersion="025eebe6f3259b0cc0f284c1700e977e291e3cf2"/>
+		<Metadata name="DataProcessor._PrcM_ИмпортЭкспортАрхитектуры" id="8f643d3a-f673-4d55-a790-d67b3f881a5a" configVersion="4c6dde5c2d1fa21a0be45ce6f527edbda076f267">
+			<Metadata name="DataProcessor._PrcM_ИмпортЭкспортАрхитектуры.TabularSection.Экспорт_Объекты.Attribute.Объект" id="0b51d41b-360b-4687-a28f-963373f63e33"/>
+			<Metadata name="DataProcessor._PrcM_ИмпортЭкспортАрхитектуры.TabularSection.Экспорт_Объекты.Attribute.ИмяТаблицы" id="67cd2cc7-bf57-433c-859d-adfe459a020a"/>
+			<Metadata name="DataProcessor._PrcM_ИмпортЭкспортАрхитектуры.Attribute.ЭкспортПутьФайла" id="691082d2-ac62-4056-a7de-8eee626ead74"/>
+			<Metadata name="DataProcessor._PrcM_ИмпортЭкспортАрхитектуры.TabularSection.Экспорт_Объекты.Attribute.ВыгружатьСвязанные" id="ad35671a-f91f-4163-aa44-9e317927909e"/>
+			<Metadata name="DataProcessor._PrcM_ИмпортЭкспортАрхитектуры.TabularSection.Экспорт_Объекты" id="aecb6116-70c0-48bc-af66-cfef9c3625e2"/>
+			<Metadata name="DataProcessor._PrcM_ИмпортЭкспортАрхитектуры.Attribute.ПутьФайлаИмпорта" id="fdbcd63b-233a-4898-b9ec-05241b5fe54a"/>
+		</Metadata>
+		<Metadata name="DataProcessor._PrcM_ИмпортЭкспортАрхитектуры.Form.Форма" id="4f3cc931-69d9-4922-8c8e-bad2a89abb15" configVersion="c8cb37b077c6ef2713b0b7b3afde9fb180842cae"/>
+		<Metadata name="DataProcessor._PrcM_ИмпортЭкспортАрхитектуры.Form.Форма.Form" id="4f3cc931-69d9-4922-8c8e-bad2a89abb15.0" configVersion="fdc59a74790ea7781b32dde6216b0423c873447a"/>
 		<Metadata name="DataProcessor._ПроверкаПримененияПравил" id="f0a49a87-8144-4ccb-a073-cae7dc346fe4" configVersion="20d0fcc6ab8c03ff0726418cb5009db714b755bd">
 			<Metadata name="DataProcessor._ПроверкаПримененияПравил.TabularSection.РезультатыПроверки.Attribute.ЗначениеСлева" id="0abfd45a-262a-4dbe-b596-f7e1a0a11f57"/>
 			<Metadata name="DataProcessor._ПроверкаПримененияПравил.TabularSection.РезультатыПроверки.Attribute.ЗначениеРеквизита_2" id="0ff6bf45-394c-48cd-9f79-76b064c0a77e"/>

@@ -110,6 +110,7 @@
 			<Enum>_СпособыПолученияЗначенияДляУсловия</Enum>
 			<DataProcessor>_ПроверкаПримененияПравил</DataProcessor>
 			<DataProcessor>ОбработкаПоказатьТекущегоПользователя</DataProcessor>
+			<DataProcessor>_PrcM_ИмпортЭкспортАрхитектуры</DataProcessor>
 			<InformationRegister>_СостояниеКарточек</InformationRegister>
 			<InformationRegister>_ИсточникиФункциональныхРолей</InformationRegister>
 			<InformationRegister>_Доступы_Карточки</InformationRegister>

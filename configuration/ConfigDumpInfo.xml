@@ -94,11 +94,12 @@
 		<Metadata name="Catalog._Правила.Template.Макет.Template" id="cb097463-0ebf-451f-9f15-0f90448509f7.0" configVersion="242af9746551c53224cba0601dc513d9ee401a97"/>
 		<Metadata name="Catalog._СтатусыКарточек" id="2c0b1c1f-c14b-43a5-8571-ededd1bb568b" configVersion="a0ba619918aab33b7ca06dec9277e805aaa12987"/>
 		<Metadata name="Catalog._СтатусыКарточек.Predefined" id="2c0b1c1f-c14b-43a5-8571-ededd1bb568b.1c" configVersion="1db99caac45fa5fd9b7447f29144f0d05cb11dd5"/>
-		<Metadata name="Catalog._ФункциональныеРоли" id="15619e99-6fcb-4c87-a89e-ec7ea03d82cd" configVersion="dc8a77ba0410cd0c2e5980accb1d87aca8b2429a">
+		<Metadata name="Catalog._ФункциональныеРоли" id="15619e99-6fcb-4c87-a89e-ec7ea03d82cd" configVersion="677035d40bbf89874aca8292d7e8d0e63c147b9e">
 			<Metadata name="Catalog._ФункциональныеРоли.Attribute.ВидКарточки" id="172d65f2-e472-4806-ac67-41f7d36a0364"/>
-			<Metadata name="Catalog._ФункциональныеРоли.Attribute.СпособПроверкиОбработкиФР" id="40c50e3c-ec0d-4087-83da-9facc7f61ddf"/>
-			<Metadata name="Catalog._ФункциональныеРоли.TabularSection.ВидыКарточки" id="6aa4a428-9388-4bc6-bde2-9fd445f38614"/>
+			<Metadata name="Catalog._ФункциональныеРоли.Attribute.Комментарий" id="49bfe7dc-c9af-492e-992c-f1bc0ba72431"/>
 		</Metadata>
+		<Metadata name="Catalog._ФункциональныеРоли.Form.ФормаЭлемента" id="bc0c3495-fad3-44d3-a4ae-744e82f65b30" configVersion="f23506078cf966378d30dc6d09504f9b5191059e"/>
+		<Metadata name="Catalog._ФункциональныеРоли.Form.ФормаЭлемента.Form" id="bc0c3495-fad3-44d3-a4ae-744e82f65b30.0" configVersion="f6b7fbe188d96e8f9705d463f4526a8ffc2adb47"/>
 		<Metadata name="Catalog._ФункциональныеРоли.Predefined" id="15619e99-6fcb-4c87-a89e-ec7ea03d82cd.1c" configVersion="1f4702efc884c19aea1cdd2c155f89d6aa887f93"/>
 		<Metadata name="Catalog.Пользователи" id="1259d4eb-d58f-47b2-8444-8e750812f81b" configVersion="765cd8d49c55e9e891b7364495ae3de4e3d743bd">
 			<Metadata name="Catalog.Пользователи.Attribute.ОграничитьДоступ_кКарточкам" id="1c2c9e2f-86e5-4411-80d5-9e665e650478"/>
@@ -257,7 +258,7 @@
 			<Metadata name="InformationRegister._СостояниеКарточек.Dimension.УИД_Элемента" id="7708aca3-792c-45ea-b655-4e68b94358bf"/>
 			<Metadata name="InformationRegister._СостояниеКарточек.Resource.ЗначениеАктивно" id="aff3cc21-0eaf-4072-bab6-d7f9952f23e1"/>
 		</Metadata>
-		<Metadata name="InformationRegister._СостояниеКарточек.ManagerModule" id="038a7065-b245-4b7c-9603-dec345000a88.2" configVersion="016be5bc42952917a69be18db7eee92305c26448"/>
+		<Metadata name="InformationRegister._СостояниеКарточек.ManagerModule" id="038a7065-b245-4b7c-9603-dec345000a88.2" configVersion="55853ace85210513574cbfdbf545349a80f95b4f"/>
 		<Metadata name="InformationRegister._СостояниеКарточек.RecordSetModule" id="038a7065-b245-4b7c-9603-dec345000a88.1" configVersion="d60d2a8ece1961225d4e546fe948707cbaa8d897"/>
 		<Metadata name="InformationRegister._СостояниеКарточек.Template._СтарыйМодульРС_РеквизитыКарточек_Рабочий" id="61e4af2b-fe7c-4cc5-8933-179373f59ebc" configVersion="1892743448d488f5c92c83228eea9f8bafd41397"/>
 		<Metadata name="InformationRegister._СостояниеКарточек.Template._СтарыйМодульРС_РеквизитыКарточек_Рабочий.Template" id="61e4af2b-fe7c-4cc5-8933-179373f59ebc.0" configVersion="c5bffd3382a1203a3d19901cd605cb6fcf1dcc75"/>

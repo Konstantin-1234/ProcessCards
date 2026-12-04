@@ -36,6 +36,8 @@ configuration/Catalogs/_Правила/Templates/Макет/Ext/Template/ru.html
 configuration/Catalogs/_СтатусыКарточек.xml
 configuration/Catalogs/_ФункциональныеРоли.xml
 configuration/Catalogs/_ФункциональныеРоли/Ext/Predefined.xml
+configuration/Catalogs/_ФункциональныеРоли/Forms/ФормаЭлемента.xml
+configuration/Catalogs/_ФункциональныеРоли/Forms/ФормаЭлемента/Ext/Form.xml
 configuration/Catalogs/Пользователи.xml
 configuration/Catalogs/Пользователи/Forms/_ФормаЭлемента.xml
 configuration/Catalogs/Пользователи/Forms/_ФормаЭлемента/Ext/Form.xml

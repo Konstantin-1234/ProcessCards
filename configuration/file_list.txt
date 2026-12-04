@@ -67,6 +67,10 @@ configuration/CommonModules/pc_РегламентныеЗадания/Ext/Module
 configuration/CommonModules/ПользователиКлиент.xml
 configuration/ConfigDumpInfo.xml
 configuration/Configuration.xml
+configuration/DataProcessors/_PrcM_ИмпортЭкспортАрхитектуры.xml
+configuration/DataProcessors/_PrcM_ИмпортЭкспортАрхитектуры/Forms/Форма.xml
+configuration/DataProcessors/_PrcM_ИмпортЭкспортАрхитектуры/Forms/Форма/Ext/Form.xml
+configuration/DataProcessors/_PrcM_ИмпортЭкспортАрхитектуры/Forms/Форма/Ext/Form/Module.bsl
 configuration/DataProcessors/_ПроверкаПримененияПравил.xml
 configuration/DataProcessors/_ПроверкаПримененияПравил/Forms/Форма.xml
 configuration/DataProcessors/_ПроверкаПримененияПравил/Forms/Форма/Ext/Form.xml

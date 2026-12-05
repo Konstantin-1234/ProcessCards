@@ -99,6 +99,9 @@
 									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 									<ContextMenu name="Экспорт_ОбъектыОбъектКонтекстноеМеню" id="24"/>
 									<ExtendedTooltip name="Экспорт_ОбъектыОбъектРасширеннаяПодсказка" id="25"/>
+									<Events>
+										<Event name="OnChange">Экспорт_ОбъектыОбъектПриИзменении</Event>
+									</Events>
 								</InputField>
 								<CheckBoxField name="Экспорт_ОбъектыВыгружатьсвязанные" id="26">
 									<DataPath>Объект.Экспорт_Объекты.ВыгружатьСвязанные</DataPath>
@@ -135,7 +138,7 @@
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Экспортировать ВYAML</v8:content>
+					<v8:content>Экспортировать В YAML</v8:content>
 				</v8:item>
 			</Title>
 			<ToolTip>

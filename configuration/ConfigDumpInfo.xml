@@ -138,7 +138,7 @@
 		<Metadata name="CommonModule.pc_РегламентныеЗадания.Module" id="30815fb9-618c-49d4-ad09-4e81dfdc6d22.0" configVersion="308436c10c02f8c10b01fd9c4be6fb71ff5de4a5"/>
 		<Metadata name="CommonModule.ПользователиКлиент" id="28f16ceb-254a-4321-a3c9-6ba657290a44" configVersion="b6b009672a34888433ab492701b35f9c7a79c518"/>
 		<Metadata name="Configuration.КарточкиДанных" id="06c2b78d-103d-482e-8d28-6a3cab3f4a4e" configVersion="025eebe6f3259b0cc0f284c1700e977e291e3cf2"/>
-		<Metadata name="DataProcessor._PrcM_ИмпортЭкспортАрхитектуры" id="8f643d3a-f673-4d55-a790-d67b3f881a5a" configVersion="4c6dde5c2d1fa21a0be45ce6f527edbda076f267">
+		<Metadata name="DataProcessor._PrcM_ИмпортЭкспортАрхитектуры" id="8f643d3a-f673-4d55-a790-d67b3f881a5a" configVersion="eda432be79ee1f6838e5d46eb20c390a3c9a0a0f">
 			<Metadata name="DataProcessor._PrcM_ИмпортЭкспортАрхитектуры.TabularSection.Экспорт_Объекты.Attribute.Объект" id="0b51d41b-360b-4687-a28f-963373f63e33"/>
 			<Metadata name="DataProcessor._PrcM_ИмпортЭкспортАрхитектуры.TabularSection.Экспорт_Объекты.Attribute.ИмяТаблицы" id="67cd2cc7-bf57-433c-859d-adfe459a020a"/>
 			<Metadata name="DataProcessor._PrcM_ИмпортЭкспортАрхитектуры.Attribute.ЭкспортПутьФайла" id="691082d2-ac62-4056-a7de-8eee626ead74"/>
@@ -147,7 +147,7 @@
 			<Metadata name="DataProcessor._PrcM_ИмпортЭкспортАрхитектуры.Attribute.ПутьФайлаИмпорта" id="fdbcd63b-233a-4898-b9ec-05241b5fe54a"/>
 		</Metadata>
 		<Metadata name="DataProcessor._PrcM_ИмпортЭкспортАрхитектуры.Form.Форма" id="4f3cc931-69d9-4922-8c8e-bad2a89abb15" configVersion="c8cb37b077c6ef2713b0b7b3afde9fb180842cae"/>
-		<Metadata name="DataProcessor._PrcM_ИмпортЭкспортАрхитектуры.Form.Форма.Form" id="4f3cc931-69d9-4922-8c8e-bad2a89abb15.0" configVersion="fdc59a74790ea7781b32dde6216b0423c873447a"/>
+		<Metadata name="DataProcessor._PrcM_ИмпортЭкспортАрхитектуры.Form.Форма.Form" id="4f3cc931-69d9-4922-8c8e-bad2a89abb15.0" configVersion="1c21bc76f51af7fb884ba54ef6f8fa8f91d0edb2"/>
 		<Metadata name="DataProcessor._ПроверкаПримененияПравил" id="f0a49a87-8144-4ccb-a073-cae7dc346fe4" configVersion="20d0fcc6ab8c03ff0726418cb5009db714b755bd">
 			<Metadata name="DataProcessor._ПроверкаПримененияПравил.TabularSection.РезультатыПроверки.Attribute.ЗначениеСлева" id="0abfd45a-262a-4dbe-b596-f7e1a0a11f57"/>
 			<Metadata name="DataProcessor._ПроверкаПримененияПравил.TabularSection.РезультатыПроверки.Attribute.ЗначениеРеквизита_2" id="0ff6bf45-394c-48cd-9f79-76b064c0a77e"/>
@@ -299,7 +299,7 @@
 		<Metadata name="SessionParameter.ТекущийПользователь" id="82fd1c98-f774-4e67-afba-0fdc7ed64f5d" configVersion="3b29d20a2606477d3f0d41b423303c76b59057a7"/>
 		<Metadata name="Style._Основной" id="71d1c22a-3051-4fd4-b7ab-4e65b31204d8" configVersion="eb9a1f7105b543fa2fab4f98f3fc8480bd28c6ec"/>
 		<Metadata name="StyleItem._ЗаголовокГруппыКолонок_Выделенный_Шрифт" id="c87c8d51-b09b-416a-8515-48da7689eb66" configVersion="e1ffb91d72688519342a8a544b5e169ad92dc0d7"/>
-		<Metadata name="Subsystem._PrcM_Архитектор" id="6247ed34-b6f9-449e-8caf-c337e3978582" configVersion="90f27a6106899ed4344c2184b62561088795000e"/>
+		<Metadata name="Subsystem._PrcM_Архитектор" id="6247ed34-b6f9-449e-8caf-c337e3978582" configVersion="2bee393b20ba6c4f51af684c6e817434011f0e82"/>
 		<Metadata name="Subsystem._PrcM_Архитектор.CommandInterface" id="6247ed34-b6f9-449e-8caf-c337e3978582.1" configVersion="6dca9f6f9e77a37d3aa6a9b8b497d85f7a639e22"/>
 		<Metadata name="Subsystem._PrcM_Архитектор.Subsystem.Движения" id="9d0a224e-a871-4a18-9d20-7c444632bd23" configVersion="7ebbce7f4e036f38f0f76ce1fe61f55abb135c9c"/>
 		<Metadata name="Subsystem._PrcM_Архитектор.Subsystem.Справочники" id="ab37907e-7341-43d4-9c19-822be3fc1cf0" configVersion="736f950147c6ed8538ba87cc2fa2d3d05f1af41b"/>

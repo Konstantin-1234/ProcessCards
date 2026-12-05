@@ -21,6 +21,7 @@
 			<Content>
 				<xr:Item xsi:type="xr:MDObjectRef">CommonCommand._ВыполнитьРегламентныеКоманды</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor._ПроверкаПримененияПравил</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor._PrcM_ИмпортЭкспортАрхитектуры</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects>

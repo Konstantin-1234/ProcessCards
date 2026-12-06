@@ -137,3 +137,5 @@ configuration/Subsystems/_PrcM_Архитектор/Ext/CommandInterface.xml
 configuration/Subsystems/_PrcM_Архитектор/Subsystems/Движения.xml
 configuration/Subsystems/_PrcM_Архитектор/Subsystems/Справочники.xml
 configuration/Subsystems/_PrcM_Оператор.xml
+configuration/тест.YAML
+configuration/тестYAML

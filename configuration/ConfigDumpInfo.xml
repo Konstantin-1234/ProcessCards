@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
 	<ConfigVersions>
-		<Metadata name="Catalog._ВидыКарточек" id="760517d2-76ad-45f1-bad9-1664e5fe380e" configVersion="a96c353fc3176915447d2eaaee6c243f4562b7c6">
+		<Metadata name="Catalog._ВидыКарточек" id="760517d2-76ad-45f1-bad9-1664e5fe380e" configVersion="dc2167cf9a2290b3eab6ea679be2175766b11bd5">
 			<Metadata name="Catalog._ВидыКарточек.TabularSection.Реквизиты.Attribute.ВидРеквизитаВХранении" id="1553b84b-dae8-4bd4-bc27-b757cc8bfac4"/>
 			<Metadata name="Catalog._ВидыКарточек.TabularSection.Реквизиты.Attribute.СтартовоеЗначениеРеквизита" id="22c947ad-d6f3-4fd0-a4ef-7791a6a12404"/>
 			<Metadata name="Catalog._ВидыКарточек.TabularSection.ВидыКарточки_родители" id="24eebd69-cdf6-4dc9-a3ea-5aa5c112ae83"/>
@@ -12,12 +12,14 @@
 			<Metadata name="Catalog._ВидыКарточек.TabularSection.Реквизиты.Attribute.ОшибкиЗаполнения" id="9d51a58b-fdf8-41b9-a9a7-cc1742f0f230"/>
 			<Metadata name="Catalog._ВидыКарточек.TabularSection.Реквизиты.Attribute.СтартовоеДействие" id="a111726c-ead1-4908-945b-483380f6c121"/>
 			<Metadata name="Catalog._ВидыКарточек.TabularSection.ОтображаемыеГруппыКоманд.Attribute.ГруппыКоманд" id="c61d9e2f-68f4-45ed-92f3-7c29ac27fa32"/>
+			<Metadata name="Catalog._ВидыКарточек.Attribute.Комментарий" id="d5bcc7e7-5114-4c1e-99ee-c9851833d619"/>
 			<Metadata name="Catalog._ВидыКарточек.TabularSection.ВидыКарточки_родители.Attribute.ВидКарточки" id="ea55a35b-0997-4039-bec2-ab0ca836feb3"/>
 		</Metadata>
 		<Metadata name="Catalog._ВидыКарточек.Form.ФормаЭлемента" id="0bc4de14-e745-4a3e-9129-00323e29d6f7" configVersion="2dd19626c4cc906be3ce021787b293839eecbdf6"/>
 		<Metadata name="Catalog._ВидыКарточек.Form.ФормаЭлемента.Form" id="0bc4de14-e745-4a3e-9129-00323e29d6f7.0" configVersion="5b6f2eb7a8bd45a7a341a1bb694f3ccc253866a8"/>
-		<Metadata name="Catalog._Действия" id="e1a6fb55-a7a9-4d89-9c66-4bc3e9a3b35c" configVersion="6484cecf4dbb47782a9ae4f50e491e42460d42b5">
+		<Metadata name="Catalog._Действия" id="e1a6fb55-a7a9-4d89-9c66-4bc3e9a3b35c" configVersion="6a03ec4e4f7c80e558a1a55de90f0bef040a279b">
 			<Metadata name="Catalog._Действия.Attribute.ТипЗначения" id="66581fab-9dbc-4d82-aed3-9f5eb9b573b5"/>
+			<Metadata name="Catalog._Действия.Attribute.Комментарий" id="f57e5037-b5b3-45ba-a8ff-7f93e35ff4a6"/>
 		</Metadata>
 		<Metadata name="Catalog._Действия.Predefined" id="e1a6fb55-a7a9-4d89-9c66-4bc3e9a3b35c.1c" configVersion="e9fd4de372c7cbf5fbcd8b397a1b88125818b5cf"/>
 		<Metadata name="Catalog._Карточки" id="043bc851-7549-484d-b470-46048099e730" configVersion="940d27be0df29a17c5b1766362c15fbdffc05203">
@@ -31,7 +33,7 @@
 		<Metadata name="Catalog._Карточки.Form.ФормаЭлемента.Form" id="cbce4a7e-332e-4afc-85c8-746b13461f0f.0" configVersion="70e0267a05c00231d0a36c75e5a1b08d3518fb05"/>
 		<Metadata name="Catalog._Карточки.Help" id="043bc851-7549-484d-b470-46048099e730.1" configVersion="80f9a577aa66922cdc03444dff2a6d9638168578"/>
 		<Metadata name="Catalog._Карточки.ObjectModule" id="043bc851-7549-484d-b470-46048099e730.0" configVersion="a3d2b6f97ad216849c7e7575bd22399d9e6d53d0"/>
-		<Metadata name="Catalog._Команды" id="543231a9-0030-43a9-a32b-39441f5a2ba4" configVersion="1faab4eb6179e33936cf87b320154f76fe151de6">
+		<Metadata name="Catalog._Команды" id="543231a9-0030-43a9-a32b-39441f5a2ba4" configVersion="c5cf9d1fe8ce44eb42f1facd69bbd19204c7cec0">
 			<Metadata name="Catalog._Команды.Attribute.ВидКарточки" id="107a27d8-6c7e-42c1-bf33-d98ff78f21f2"/>
 			<Metadata name="Catalog._Команды.TabularSection.ГруппыКоманды" id="12ccb708-6c98-47e8-8a20-d7ea78cc2d85"/>
 			<Metadata name="Catalog._Команды.TabularSection.ФункциональныеРоли" id="19fb43b9-3713-4fce-93e3-679860d1fff4"/>
@@ -41,14 +43,19 @@
 			<Metadata name="Catalog._Команды.TabularSection.ФункциональныеРоли.Attribute.СпособГруппировки" id="886608fe-3510-4e77-84dd-cd52733814ca"/>
 			<Metadata name="Catalog._Команды.Attribute.АвтоОбработка" id="bd79fe0f-2da2-4f0d-8633-aca3079c1ba1"/>
 			<Metadata name="Catalog._Команды.Attribute.ШаблонПредставления" id="bf7adf66-1955-4d08-8c4f-cefc20cd5063"/>
+			<Metadata name="Catalog._Команды.Attribute.Комментарий" id="f7446b53-0588-4633-8470-68674c88e2f5"/>
 		</Metadata>
 		<Metadata name="Catalog._Команды.Form.ФормаЭлемента" id="c7968350-39f7-44dd-9f1f-8529ee12a300" configVersion="e8d2f971364eab331351aedaf84a5aae332e8a4c"/>
 		<Metadata name="Catalog._Команды.Form.ФормаЭлемента.Form" id="c7968350-39f7-44dd-9f1f-8529ee12a300.0" configVersion="bee3dfd0197595a49386294d0537d49c60599a74"/>
 		<Metadata name="Catalog._Команды.ManagerModule" id="543231a9-0030-43a9-a32b-39441f5a2ba4.3" configVersion="375c05997fbb63fcd104791171af6e2ceaf3755e"/>
-		<Metadata name="Catalog._КомандыГруппы" id="a5cd451d-8d52-47ae-88a7-c70d954a30e3" configVersion="9032a9e881428c3557d3d01a61217089bdcf8087"/>
-		<Metadata name="Catalog._МетодыПолученияЗначений" id="157d2401-af5c-4c99-ae59-372f7112a7c8" configVersion="9b0d8b6ac101211e32e667c8bba3e797d80284a8"/>
+		<Metadata name="Catalog._КомандыГруппы" id="a5cd451d-8d52-47ae-88a7-c70d954a30e3" configVersion="7185faa9b8d82e6b8d9e78ad38fae1ff3743446b">
+			<Metadata name="Catalog._КомандыГруппы.Attribute.Комментарий" id="3e6083a3-33f2-462f-9b39-a5613600b8b3"/>
+		</Metadata>
+		<Metadata name="Catalog._МетодыПолученияЗначений" id="157d2401-af5c-4c99-ae59-372f7112a7c8" configVersion="aedef93b3d037e0313adbc2e5efbdab03aaea13d">
+			<Metadata name="Catalog._МетодыПолученияЗначений.Attribute.Комментарий" id="9a660f7f-b6dd-4904-a410-92de87dbe3eb"/>
+		</Metadata>
 		<Metadata name="Catalog._МетодыПолученияЗначений.Predefined" id="157d2401-af5c-4c99-ae59-372f7112a7c8.1c" configVersion="e2dfc50c01c6d09d23165de4ec9ab98a466c242f"/>
-		<Metadata name="Catalog._Правила" id="55bfcf6e-5f2f-4d56-a342-254d89ae6133" configVersion="fdb310f70eaf8cdcd7eff7e2f25500aa8a7e82c6">
+		<Metadata name="Catalog._Правила" id="55bfcf6e-5f2f-4d56-a342-254d89ae6133" configVersion="d70d2599b22c9c43efbde6badba005249047850e">
 			<Metadata name="Catalog._Правила.TabularSection.Действия.Attribute.Действие_ФункциональнаяРоль" id="008f878f-62e8-4223-8ccc-2f8baef08d9a"/>
 			<Metadata name="Catalog._Правила.TabularSection.Действия.Attribute.ФункцияПолученияЗначения" id="0ba0cda7-7369-4fc6-b0d1-dbb430a94e56"/>
 			<Metadata name="Catalog._Правила.TabularSection.Условия.Attribute.ФункциональнаяРоль" id="0e11f18e-fdfe-4150-80ac-06169a79d5d1"/>
@@ -69,6 +76,7 @@
 			<Metadata name="Catalog._Правила.TabularSection.Условия.Attribute.Сравнение_2" id="8f3bf415-b329-40fe-9d5b-790929c4abd8"/>
 			<Metadata name="Catalog._Правила.TabularSection.Действия.Attribute.ЗначениеРеквизита" id="9869dfe2-02e5-4066-be25-0113dc931b1a"/>
 			<Metadata name="Catalog._Правила.TabularSection.Действия" id="a6bc98a6-eff0-4744-9895-658516a71a98"/>
+			<Metadata name="Catalog._Правила.Attribute.Комментарий" id="a856752d-9d62-44d1-8ca5-c20a98cab131"/>
 			<Metadata name="Catalog._Правила.TabularSection.Действия.Attribute.СпособВычисленияЗначения" id="ab764096-96a5-41c3-be12-fb9d2789effd"/>
 			<Metadata name="Catalog._Правила.TabularSection.Условия.Attribute.ЗначениеРеквизита_1" id="b67b5fff-d81f-412c-b16d-7a620b43726a"/>
 			<Metadata name="Catalog._Правила.TabularSection.Условия.Attribute.ВидРеквизитаСвязаннойКарточки_2" id="bb83e77e-ce41-4c5a-980b-3ad6acc34283"/>
@@ -92,7 +100,9 @@
 		<Metadata name="Catalog._Правила.ObjectModule" id="55bfcf6e-5f2f-4d56-a342-254d89ae6133.0" configVersion="83530947db7f315a5ab94af864c28266e8d5a617"/>
 		<Metadata name="Catalog._Правила.Template.Макет" id="cb097463-0ebf-451f-9f15-0f90448509f7" configVersion="3eb22596e59b94c9d6893befc02ab05d83e88a29"/>
 		<Metadata name="Catalog._Правила.Template.Макет.Template" id="cb097463-0ebf-451f-9f15-0f90448509f7.0" configVersion="242af9746551c53224cba0601dc513d9ee401a97"/>
-		<Metadata name="Catalog._СтатусыКарточек" id="2c0b1c1f-c14b-43a5-8571-ededd1bb568b" configVersion="a0ba619918aab33b7ca06dec9277e805aaa12987"/>
+		<Metadata name="Catalog._СтатусыКарточек" id="2c0b1c1f-c14b-43a5-8571-ededd1bb568b" configVersion="36234175fac81496779703d73c0404cb016842a8">
+			<Metadata name="Catalog._СтатусыКарточек.Attribute.Комментарий" id="8664ba32-7643-409a-a316-ab9974bcff08"/>
+		</Metadata>
 		<Metadata name="Catalog._СтатусыКарточек.Predefined" id="2c0b1c1f-c14b-43a5-8571-ededd1bb568b.1c" configVersion="1db99caac45fa5fd9b7447f29144f0d05cb11dd5"/>
 		<Metadata name="Catalog._ФункциональныеРоли" id="15619e99-6fcb-4c87-a89e-ec7ea03d82cd" configVersion="677035d40bbf89874aca8292d7e8d0e63c147b9e">
 			<Metadata name="Catalog._ФункциональныеРоли.Attribute.ВидКарточки" id="172d65f2-e472-4806-ac67-41f7d36a0364"/>
@@ -107,16 +117,17 @@
 		</Metadata>
 		<Metadata name="Catalog.Пользователи.Form._ФормаЭлемента" id="530fd506-badd-4cd6-93ef-9056b1b9713d" configVersion="125a2fc16cd36411783eae452b39eaa127516db2"/>
 		<Metadata name="Catalog.Пользователи.Form._ФормаЭлемента.Form" id="530fd506-badd-4cd6-93ef-9056b1b9713d.0" configVersion="03dca1765a2721d30feacdae7c4875aa7e183ebe"/>
-		<Metadata name="ChartOfCharacteristicTypes._ВидыРеквизитов" id="83b3c809-34db-4482-b21e-e527470ca783" configVersion="0166cbdc3cdadc15578e0b389768f9334ffe0918">
+		<Metadata name="ChartOfCharacteristicTypes._ВидыРеквизитов" id="83b3c809-34db-4482-b21e-e527470ca783" configVersion="285c99825dd6462c1dd52484c6a693d220637a50">
 			<Metadata name="ChartOfCharacteristicTypes._ВидыРеквизитов.Attribute.ВидКарточки" id="1ae6b0b4-a222-4630-9dda-9f6ecc63ff12"/>
 			<Metadata name="ChartOfCharacteristicTypes._ВидыРеквизитов.Attribute.ЭтоСписок" id="8e2207e6-04eb-457e-b0e4-ba9b2226f5df"/>
-			<Metadata name="ChartOfCharacteristicTypes._ВидыРеквизитов.Attribute.Коментарий" id="a831ae27-c4a2-4549-917e-e83ba3fabe02"/>
+			<Metadata name="ChartOfCharacteristicTypes._ВидыРеквизитов.Attribute.Комментарий" id="a831ae27-c4a2-4549-917e-e83ba3fabe02"/>
 			<Metadata name="ChartOfCharacteristicTypes._ВидыРеквизитов.Attribute.ТипЗначения_ПВХ" id="c3cea422-e6bf-445b-adc9-549b5254e952"/>
 		</Metadata>
 		<Metadata name="ChartOfCharacteristicTypes._ВидыРеквизитов.Form.ФормаЭлемента" id="032c11f1-9caa-4c84-a3ef-1daaaff69eae" configVersion="f65261e992ac4267d4c65b3f9835b48363f433d7"/>
 		<Metadata name="ChartOfCharacteristicTypes._ВидыРеквизитов.Form.ФормаЭлемента.Form" id="032c11f1-9caa-4c84-a3ef-1daaaff69eae.0" configVersion="95bbcc0bf1d64e1c6bd2c69c5db24cd5d026bca2"/>
 		<Metadata name="ChartOfCharacteristicTypes._ВидыРеквизитов.Predefined" id="83b3c809-34db-4482-b21e-e527470ca783.7" configVersion="e2e6e4a65d268aa30222489823abc50340ff05e2"/>
-		<Metadata name="ChartOfCharacteristicTypes._ТипыЗначений" id="1f165959-423d-47cb-b188-32cf72567f60" configVersion="42dea0a6eec699c70a406f170a35c497541ca5d5">
+		<Metadata name="ChartOfCharacteristicTypes._ТипыЗначений" id="1f165959-423d-47cb-b188-32cf72567f60" configVersion="4e084e9494d9dce2e77306d6199a78d8fd33ddf0">
+			<Metadata name="ChartOfCharacteristicTypes._ТипыЗначений.Attribute.Комментарий" id="4d9f5fcd-57e2-43b3-a25b-65d2e9c130d3"/>
 			<Metadata name="ChartOfCharacteristicTypes._ТипыЗначений.Attribute.ЭтоСписок" id="7aa3ef29-2cb7-4f43-addb-b3e35096af4f"/>
 		</Metadata>
 		<Metadata name="ChartOfCharacteristicTypes._ТипыЗначений.Form.ФормаЭлемента" id="b65d966f-ce48-4e2f-a8e2-34ee82eaf827" configVersion="d6d578988a7c15647bb53b2c2ce8bda10bedd961"/>
@@ -147,7 +158,7 @@
 			<Metadata name="DataProcessor._PrcM_ИмпортЭкспортАрхитектуры.Attribute.ПутьФайлаИмпорта" id="fdbcd63b-233a-4898-b9ec-05241b5fe54a"/>
 		</Metadata>
 		<Metadata name="DataProcessor._PrcM_ИмпортЭкспортАрхитектуры.Form.Форма" id="4f3cc931-69d9-4922-8c8e-bad2a89abb15" configVersion="c8cb37b077c6ef2713b0b7b3afde9fb180842cae"/>
-		<Metadata name="DataProcessor._PrcM_ИмпортЭкспортАрхитектуры.Form.Форма.Form" id="4f3cc931-69d9-4922-8c8e-bad2a89abb15.0" configVersion="1c21bc76f51af7fb884ba54ef6f8fa8f91d0edb2"/>
+		<Metadata name="DataProcessor._PrcM_ИмпортЭкспортАрхитектуры.Form.Форма.Form" id="4f3cc931-69d9-4922-8c8e-bad2a89abb15.0" configVersion="9ef747ec869e3c7910f12243af7d03141a824fae"/>
 		<Metadata name="DataProcessor._ПроверкаПримененияПравил" id="f0a49a87-8144-4ccb-a073-cae7dc346fe4" configVersion="20d0fcc6ab8c03ff0726418cb5009db714b755bd">
 			<Metadata name="DataProcessor._ПроверкаПримененияПравил.TabularSection.РезультатыПроверки.Attribute.ЗначениеСлева" id="0abfd45a-262a-4dbe-b596-f7e1a0a11f57"/>
 			<Metadata name="DataProcessor._ПроверкаПримененияПравил.TabularSection.РезультатыПроверки.Attribute.ЗначениеРеквизита_2" id="0ff6bf45-394c-48cd-9f79-76b064c0a77e"/>

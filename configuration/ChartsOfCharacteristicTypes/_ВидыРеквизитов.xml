@@ -234,11 +234,11 @@
 			</Attribute>
 			<Attribute uuid="a831ae27-c4a2-4549-917e-e83ba3fabe02">
 				<Properties>
-					<Name>Коментарий</Name>
+					<Name>Комментарий</Name>
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Коментарий</v8:content>
+							<v8:content>Комментарий</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>

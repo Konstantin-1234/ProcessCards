@@ -50,7 +50,15 @@
 							<DataPath>Объект.Экспорт_Объекты</DataPath>
 							<RowFilter xsi:nil="true"/>
 							<ContextMenu name="Экспорт_ОбъектыКонтекстноеМеню" id="5"/>
-							<AutoCommandBar name="Экспорт_ОбъектыКоманднаяПанель" id="6"/>
+							<AutoCommandBar name="Экспорт_ОбъектыКоманднаяПанель" id="6">
+								<ChildItems>
+									<Button name="Экспорт_ОбъектыКомандаЭкспортироватьВYAML" id="33">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.КомандаЭкспортироватьВYAML</CommandName>
+										<ExtendedTooltip name="Экспорт_ОбъектыКомандаЭкспортироватьВYAMLРасширеннаяПодсказка" id="34"/>
+									</Button>
+								</ChildItems>
+							</AutoCommandBar>
 							<ExtendedTooltip name="Экспорт_ОбъектыРасширеннаяПодсказка" id="7"/>
 							<SearchStringAddition name="Экспорт_ОбъектыСтрокаПоиска" id="8">
 								<AdditionSource>

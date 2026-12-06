@@ -158,7 +158,7 @@
 			<Metadata name="DataProcessor._PrcM_ИмпортЭкспортАрхитектуры.Attribute.ПутьФайлаИмпорта" id="fdbcd63b-233a-4898-b9ec-05241b5fe54a"/>
 		</Metadata>
 		<Metadata name="DataProcessor._PrcM_ИмпортЭкспортАрхитектуры.Form.Форма" id="4f3cc931-69d9-4922-8c8e-bad2a89abb15" configVersion="c8cb37b077c6ef2713b0b7b3afde9fb180842cae"/>
-		<Metadata name="DataProcessor._PrcM_ИмпортЭкспортАрхитектуры.Form.Форма.Form" id="4f3cc931-69d9-4922-8c8e-bad2a89abb15.0" configVersion="9ef747ec869e3c7910f12243af7d03141a824fae"/>
+		<Metadata name="DataProcessor._PrcM_ИмпортЭкспортАрхитектуры.Form.Форма.Form" id="4f3cc931-69d9-4922-8c8e-bad2a89abb15.0" configVersion="645459ef556001c115ee3372a60c0beb29fea172"/>
 		<Metadata name="DataProcessor._ПроверкаПримененияПравил" id="f0a49a87-8144-4ccb-a073-cae7dc346fe4" configVersion="20d0fcc6ab8c03ff0726418cb5009db714b755bd">
 			<Metadata name="DataProcessor._ПроверкаПримененияПравил.TabularSection.РезультатыПроверки.Attribute.ЗначениеСлева" id="0abfd45a-262a-4dbe-b596-f7e1a0a11f57"/>
 			<Metadata name="DataProcessor._ПроверкаПримененияПравил.TabularSection.РезультатыПроверки.Attribute.ЗначениеРеквизита_2" id="0ff6bf45-394c-48cd-9f79-76b064c0a77e"/>

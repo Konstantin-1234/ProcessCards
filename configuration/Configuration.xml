@@ -84,6 +84,8 @@
 			<CommonModule>_JSON</CommonModule>
 			<CommonModule>ПользователиКлиент</CommonModule>
 			<CommonModule>pc_РегламентныеЗадания</CommonModule>
+			<CommonModule>PrcMg_ИмпортИзYAML</CommonModule>
+			<CommonModule>PrcMg_YAML</CommonModule>
 			<ScheduledJob>_ВыполнениеРегламентныхКоманд</ScheduledJob>
 			<DefinedType>_Хранение</DefinedType>
 			<CommonCommand>_ВыполнитьРегламентныеКоманды</CommonCommand>

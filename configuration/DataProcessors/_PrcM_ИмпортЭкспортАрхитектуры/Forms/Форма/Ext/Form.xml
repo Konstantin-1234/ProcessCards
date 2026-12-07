@@ -154,7 +154,7 @@
 						</InputField>
 						<Button name="КомандаИпортироватьИзYAML" id="40">
 							<Type>UsualButton</Type>
-							<CommandName>Form.Command.КомандаИпортироватьИзYAML</CommandName>
+							<CommandName>Form.Command.КомандаИмпортироватьИзYAML</CommandName>
 							<ExtendedTooltip name="КомандаИпортироватьИзYAMLРасширеннаяПодсказка" id="41"/>
 						</Button>
 					</ChildItems>
@@ -186,20 +186,20 @@
 			</ToolTip>
 			<Action>КомандаЭкспортироватьВYAML</Action>
 		</Command>
-		<Command name="КомандаИпортироватьИзYAML" id="2">
+		<Command name="КомандаИмпортироватьИзYAML" id="2">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Ипортировать из YAML</v8:content>
+					<v8:content>Импортировать из YAML</v8:content>
 				</v8:item>
 			</Title>
 			<ToolTip>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Команда ипортировать из YAML</v8:content>
+					<v8:content>Команда импортировать из YAML</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Action>КомандаИпортироватьИзYAML</Action>
+			<Action>КомандаИмпортироватьИзYAML</Action>
 		</Command>
 	</Commands>
 </Form>

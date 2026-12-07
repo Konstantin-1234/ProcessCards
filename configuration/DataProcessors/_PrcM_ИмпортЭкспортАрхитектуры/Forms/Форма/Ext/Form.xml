@@ -52,7 +52,7 @@
 							<ContextMenu name="Экспорт_ОбъектыКонтекстноеМеню" id="5"/>
 							<AutoCommandBar name="Экспорт_ОбъектыКоманднаяПанель" id="6">
 								<ChildItems>
-									<Button name="Экспорт_ОбъектыКомандаЭкспортироватьВYAML" id="33">
+									<Button name="Экспорт_ОбъектыКомандаЭкспортироватьВYAML" id="33" DisplayImportance="VeryHigh">
 										<Type>CommandBarButton</Type>
 										<CommandName>Form.Command.КомандаЭкспортироватьВYAML</CommandName>
 										<ExtendedTooltip name="Экспорт_ОбъектыКомандаЭкспортироватьВYAMLРасширеннаяПодсказка" id="34"/>
@@ -130,6 +130,35 @@
 						</Table>
 					</ChildItems>
 				</Page>
+				<Page name="СтраницаИмпорт" id="35">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Импорт</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница импорт</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СтраницаИмпортРасширеннаяПодсказка" id="36"/>
+					<ChildItems>
+						<InputField name="ИмпортПутьФайла" id="37">
+							<DataPath>Объект.ИмпортПутьФайла</DataPath>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ИмпортПутьФайлаКонтекстноеМеню" id="38"/>
+							<ExtendedTooltip name="ИмпортПутьФайлаРасширеннаяПодсказка" id="39"/>
+						</InputField>
+						<Button name="КомандаИпортироватьИзYAML" id="40">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.КомандаИпортироватьИзYAML</CommandName>
+							<ExtendedTooltip name="КомандаИпортироватьИзYAMLРасширеннаяПодсказка" id="41"/>
+						</Button>
+					</ChildItems>
+				</Page>
 			</ChildItems>
 		</Pages>
 	</ChildItems>
@@ -156,6 +185,21 @@
 				</v8:item>
 			</ToolTip>
 			<Action>КомандаЭкспортироватьВYAML</Action>
+		</Command>
+		<Command name="КомандаИпортироватьИзYAML" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ипортировать из YAML</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Команда ипортировать из YAML</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>КомандаИпортироватьИзYAML</Action>
 		</Command>
 	</Commands>
 </Form>

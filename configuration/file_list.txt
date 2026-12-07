@@ -64,6 +64,10 @@ configuration/CommonModules/_НаКлиенте.xml
 configuration/CommonModules/_НаКлиенте/Ext/Module.bsl
 configuration/CommonModules/pc_РегламентныеЗадания.xml
 configuration/CommonModules/pc_РегламентныеЗадания/Ext/Module.bsl
+configuration/CommonModules/PrcMg_YAML.xml
+configuration/CommonModules/PrcMg_YAML/Ext/Module.bsl
+configuration/CommonModules/PrcMg_ИмпортИзYAML.xml
+configuration/CommonModules/PrcMg_ИмпортИзYAML/Ext/Module.bsl
 configuration/CommonModules/ПользователиКлиент.xml
 configuration/ConfigDumpInfo.xml
 configuration/Configuration.xml

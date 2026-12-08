@@ -1,3 +1,4 @@
+﻿Время загрузки в репозиторий 08.12.2026 16:51:44 - Evelyn
 configuration/Catalogs/_ВидыКарточек.xml
 configuration/Catalogs/_ВидыКарточек/Forms/ФормаЭлемента.xml
 configuration/Catalogs/_ВидыКарточек/Forms/ФормаЭлемента/Ext/Form.xml
@@ -54,6 +55,8 @@ configuration/CommonCommands/_ВыполнитьРегламентныеКома
 configuration/CommonCommands/_ВыполнитьРегламентныеКоманды/Ext/CommandModule.bsl
 configuration/CommonModules/_JSON.xml
 configuration/CommonModules/_JSON/Ext/Module.bsl
+configuration/CommonModules/_PrcM_ИмпортИзYAML.xml
+configuration/CommonModules/_PrcM_ИмпортИзYAML/Ext/Module.bsl
 configuration/CommonModules/_ВызовСервера.xml
 configuration/CommonModules/_ВызовСервера/Ext/Module.bsl
 configuration/CommonModules/_КомандыВызовСервера.xml
@@ -64,10 +67,8 @@ configuration/CommonModules/_НаКлиенте.xml
 configuration/CommonModules/_НаКлиенте/Ext/Module.bsl
 configuration/CommonModules/pc_РегламентныеЗадания.xml
 configuration/CommonModules/pc_РегламентныеЗадания/Ext/Module.bsl
-configuration/CommonModules/PrcMg_YAML.xml
-configuration/CommonModules/PrcMg_YAML/Ext/Module.bsl
-configuration/CommonModules/PrcMg_ИмпортИзYAML.xml
-configuration/CommonModules/PrcMg_ИмпортИзYAML/Ext/Module.bsl
+configuration/CommonModules/YAML.xml
+configuration/CommonModules/YAML/Ext/Module.bsl
 configuration/CommonModules/ПользователиКлиент.xml
 configuration/ConfigDumpInfo.xml
 configuration/Configuration.xml

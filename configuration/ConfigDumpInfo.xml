@@ -1,4 +1,5 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+﻿Время загрузки в репозиторий 08.12.2026 16:51:44 - Evelyn
+<?xml version="1.0" encoding="UTF-8"?>
 <ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
 	<ConfigVersions>
 		<Metadata name="Catalog._ВидыКарточек" id="760517d2-76ad-45f1-bad9-1664e5fe380e" configVersion="dc2167cf9a2290b3eab6ea679be2175766b11bd5">
@@ -135,12 +136,12 @@
 		<Metadata name="ChartOfCharacteristicTypes._ТипыЗначений.Predefined" id="1f165959-423d-47cb-b188-32cf72567f60.7" configVersion="f18a2ee66e5c49417dd99626da03cd9d262a85df"/>
 		<Metadata name="CommonCommand._ВыполнитьРегламентныеКоманды" id="c0a9d307-060a-48a9-bd7d-f9edaa38234f" configVersion="41f5e3ef76a727db2ae6011b8b7b3690e43075d1"/>
 		<Metadata name="CommonCommand._ВыполнитьРегламентныеКоманды.CommandModule" id="c0a9d307-060a-48a9-bd7d-f9edaa38234f.2" configVersion="c50f1d33752ffd45d1c08de85f1c5434d86c2a73"/>
-		<Metadata name="CommonModule.PrcMg_YAML" id="e8d82e82-1b04-4f3c-b0e8-a0745e9bba23" configVersion="85261ca6f67e42041cf60e38ad3291fa96ad0b3e"/>
-		<Metadata name="CommonModule.PrcMg_YAML.Module" id="e8d82e82-1b04-4f3c-b0e8-a0745e9bba23.0" configVersion="3c77bf4d569486fdb3824811ccd8d8563c6e20e1"/>
-		<Metadata name="CommonModule.PrcMg_ИмпортИзYAML" id="9e3cca0f-44e6-4b4f-bacf-0ffc6cafee2c" configVersion="67a6da1d4d0f51f05cfcefbc8bfe3451c84b5c7d"/>
-		<Metadata name="CommonModule.PrcMg_ИмпортИзYAML.Module" id="9e3cca0f-44e6-4b4f-bacf-0ffc6cafee2c.0" configVersion="b9cc6fdbc7d979703ecffbb7fa645cbaf4a83bc5"/>
+		<Metadata name="CommonModule.YAML" id="e8d82e82-1b04-4f3c-b0e8-a0745e9bba23" configVersion="53c1763f666012f683b3834b6b21ddc17493aaf5"/>
+		<Metadata name="CommonModule.YAML.Module" id="e8d82e82-1b04-4f3c-b0e8-a0745e9bba23.0" configVersion="0b2cfad92f469678f8e88ebc13accdc4d9952cdb"/>
 		<Metadata name="CommonModule._JSON" id="ff1f9ee0-a9d7-4359-bff2-825798264f79" configVersion="f95a03c18c3f7b6f66963e62d2c0735542b44f91"/>
 		<Metadata name="CommonModule._JSON.Module" id="ff1f9ee0-a9d7-4359-bff2-825798264f79.0" configVersion="17d8e0fd473cecdc603309f837c3896b08bc2109"/>
+		<Metadata name="CommonModule._PrcM_ИмпортИзYAML" id="9e3cca0f-44e6-4b4f-bacf-0ffc6cafee2c" configVersion="5aebddee1d7cb2a50254059c3096d28cabe76306"/>
+		<Metadata name="CommonModule._PrcM_ИмпортИзYAML.Module" id="9e3cca0f-44e6-4b4f-bacf-0ffc6cafee2c.0" configVersion="6682b11737e103bff093833f3f3215adc20e36b4"/>
 		<Metadata name="CommonModule._ВызовСервера" id="db3edd5b-a5f6-4b15-8349-04c166b2b123" configVersion="715093222954680bd7c79fa7f31bd66f7856a0ff"/>
 		<Metadata name="CommonModule._ВызовСервера.Module" id="db3edd5b-a5f6-4b15-8349-04c166b2b123.0" configVersion="e96e57a48e1488fdfcfe3f79208b70e4dacffbe3"/>
 		<Metadata name="CommonModule._КомандыВызовСервера" id="fe4f6c99-8299-40fb-a946-9887570394c8" configVersion="85322e86c9860000970ced8e5ed1dc28886baf29"/>
@@ -162,7 +163,7 @@
 			<Metadata name="DataProcessor._PrcM_ИмпортЭкспортАрхитектуры.Attribute.ИмпортПутьФайла" id="fdbcd63b-233a-4898-b9ec-05241b5fe54a"/>
 		</Metadata>
 		<Metadata name="DataProcessor._PrcM_ИмпортЭкспортАрхитектуры.Form.Форма" id="4f3cc931-69d9-4922-8c8e-bad2a89abb15" configVersion="c8cb37b077c6ef2713b0b7b3afde9fb180842cae"/>
-		<Metadata name="DataProcessor._PrcM_ИмпортЭкспортАрхитектуры.Form.Форма.Form" id="4f3cc931-69d9-4922-8c8e-bad2a89abb15.0" configVersion="1999b055f69d0df83300ca41173eef12dd928314"/>
+		<Metadata name="DataProcessor._PrcM_ИмпортЭкспортАрхитектуры.Form.Форма.Form" id="4f3cc931-69d9-4922-8c8e-bad2a89abb15.0" configVersion="9103466108255c3ccb16a8469bc7febff7d18044"/>
 		<Metadata name="DataProcessor._ПроверкаПримененияПравил" id="f0a49a87-8144-4ccb-a073-cae7dc346fe4" configVersion="20d0fcc6ab8c03ff0726418cb5009db714b755bd">
 			<Metadata name="DataProcessor._ПроверкаПримененияПравил.TabularSection.РезультатыПроверки.Attribute.ЗначениеСлева" id="0abfd45a-262a-4dbe-b596-f7e1a0a11f57"/>
 			<Metadata name="DataProcessor._ПроверкаПримененияПравил.TabularSection.РезультатыПроверки.Attribute.ЗначениеРеквизита_2" id="0ff6bf45-394c-48cd-9f79-76b064c0a77e"/>

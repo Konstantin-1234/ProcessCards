@@ -1,4 +1,4 @@
-﻿Время загрузки в репозиторий 16.12.2026 18:12:47 - Victoria
+﻿Время загрузки в репозиторий 17.12.2026 12:20:24 - Isabella
 <?xml version="1.0" encoding="UTF-8"?>
 <ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
 	<ConfigVersions>
@@ -136,10 +136,10 @@
 		<Metadata name="ChartOfCharacteristicTypes._ТипыЗначений.Predefined" id="1f165959-423d-47cb-b188-32cf72567f60.7" configVersion="f18a2ee66e5c49417dd99626da03cd9d262a85df"/>
 		<Metadata name="CommonCommand._ВыполнитьРегламентныеКоманды" id="c0a9d307-060a-48a9-bd7d-f9edaa38234f" configVersion="41f5e3ef76a727db2ae6011b8b7b3690e43075d1"/>
 		<Metadata name="CommonCommand._ВыполнитьРегламентныеКоманды.CommandModule" id="c0a9d307-060a-48a9-bd7d-f9edaa38234f.2" configVersion="c50f1d33752ffd45d1c08de85f1c5434d86c2a73"/>
-		<Metadata name="CommonModule.PrcMg_YAML" id="e8d82e82-1b04-4f3c-b0e8-a0745e9bba23" configVersion="85261ca6f67e42041cf60e38ad3291fa96ad0b3e"/>
-		<Metadata name="CommonModule.PrcMg_YAML.Module" id="e8d82e82-1b04-4f3c-b0e8-a0745e9bba23.0" configVersion="3c77bf4d569486fdb3824811ccd8d8563c6e20e1"/>
+		<Metadata name="CommonModule.PrcMg_YAML" id="e8d82e82-1b04-4f3c-b0e8-a0745e9bba23" configVersion="a3cf9988c961ff49d81cc3b0f661696c76b8afb9"/>
+		<Metadata name="CommonModule.PrcMg_YAML.Module" id="e8d82e82-1b04-4f3c-b0e8-a0745e9bba23.0" configVersion="c8ce2e453970f2e2dda2f4e8dad744f62785c55b"/>
 		<Metadata name="CommonModule.PrcMg_ИмпортИзYAML" id="9e3cca0f-44e6-4b4f-bacf-0ffc6cafee2c" configVersion="67a6da1d4d0f51f05cfcefbc8bfe3451c84b5c7d"/>
-		<Metadata name="CommonModule.PrcMg_ИмпортИзYAML.Module" id="9e3cca0f-44e6-4b4f-bacf-0ffc6cafee2c.0" configVersion="b9cc6fdbc7d979703ecffbb7fa645cbaf4a83bc5"/>
+		<Metadata name="CommonModule.PrcMg_ИмпортИзYAML.Module" id="9e3cca0f-44e6-4b4f-bacf-0ffc6cafee2c.0" configVersion="5237109cf342c1cc9c74164744c50a4b5006549b"/>
 		<Metadata name="CommonModule._JSON" id="ff1f9ee0-a9d7-4359-bff2-825798264f79" configVersion="f95a03c18c3f7b6f66963e62d2c0735542b44f91"/>
 		<Metadata name="CommonModule._JSON.Module" id="ff1f9ee0-a9d7-4359-bff2-825798264f79.0" configVersion="17d8e0fd473cecdc603309f837c3896b08bc2109"/>
 		<Metadata name="CommonModule._ВызовСервера" id="db3edd5b-a5f6-4b15-8349-04c166b2b123" configVersion="715093222954680bd7c79fa7f31bd66f7856a0ff"/>
@@ -277,7 +277,7 @@
 		</Metadata>
 		<Metadata name="InformationRegister._ИсточникиФункциональныхРолей.Form.ФормаЗаписи" id="ea1f7dc9-1dcd-4068-b65d-ecd2cd4b130d" configVersion="878431eda5f5d4438a971a3b1694b8dde891a03a"/>
 		<Metadata name="InformationRegister._ИсточникиФункциональныхРолей.Form.ФормаЗаписи.Form" id="ea1f7dc9-1dcd-4068-b65d-ecd2cd4b130d.0" configVersion="7e07f6117545b570a0894cdd775fe518ea250579"/>
-		<Metadata name="InformationRegister._СостояниеКарточек" id="038a7065-b245-4b7c-9603-dec345000a88" configVersion="e893092d90edad343b0eb9a8f30a64ef6de99768">
+		<Metadata name="InformationRegister._СостояниеКарточек" id="038a7065-b245-4b7c-9603-dec345000a88" configVersion="98e41851650c42530c9864ada8f2f32c61edd1f0">
 			<Metadata name="InformationRegister._СостояниеКарточек.Dimension.ВидРеквизита" id="3754f850-c429-4b26-83f9-667384ffd004"/>
 			<Metadata name="InformationRegister._СостояниеКарточек.Dimension.Карточка" id="4dffdf34-bd25-4b29-9863-14c425a0a25a"/>
 			<Metadata name="InformationRegister._СостояниеКарточек.Resource.ЗначениеРеквизита" id="4ea857a5-05a1-4a21-b5b5-83056d7ca19c"/>
@@ -286,17 +286,6 @@
 		</Metadata>
 		<Metadata name="InformationRegister._СостояниеКарточек.ManagerModule" id="038a7065-b245-4b7c-9603-dec345000a88.2" configVersion="55853ace85210513574cbfdbf545349a80f95b4f"/>
 		<Metadata name="InformationRegister._СостояниеКарточек.RecordSetModule" id="038a7065-b245-4b7c-9603-dec345000a88.1" configVersion="d60d2a8ece1961225d4e546fe948707cbaa8d897"/>
-		<Metadata name="InformationRegister._СостояниеКарточек.Template._СтарыйМодульРС_РеквизитыКарточек_Рабочий" id="61e4af2b-fe7c-4cc5-8933-179373f59ebc" configVersion="1892743448d488f5c92c83228eea9f8bafd41397"/>
-		<Metadata name="InformationRegister._СостояниеКарточек.Template._СтарыйМодульРС_РеквизитыКарточек_Рабочий.Template" id="61e4af2b-fe7c-4cc5-8933-179373f59ebc.0" configVersion="c5bffd3382a1203a3d19901cd605cb6fcf1dcc75"/>
-		<Metadata name="InformationRegister._СостояниеКарточек.Template.Модуль_ПолученныйОтИИ" id="ec168567-9161-4c0d-94cb-7777b6f9acb8" configVersion="6c2d3aaf8805a5dbe0792e1e457725ef9e1dba86"/>
-		<Metadata name="InformationRegister._СостояниеКарточек.Template.Модуль_ПолученныйОтИИ.Template" id="ec168567-9161-4c0d-94cb-7777b6f9acb8.0" configVersion="61266b57b3daaace47a0e53b5b397e0d9bfddf84"/>
-		<Metadata name="InformationRegister._СостояниеКарточек.Template.Модуль_Правка" id="dc892d99-4704-49a3-8858-5fb7f93947ca" configVersion="edc474f6c0d58a07a4b4762b584f4e38d4a48623"/>
-		<Metadata name="InformationRegister._СостояниеКарточек.Template.Модуль_Правка.Template" id="dc892d99-4704-49a3-8858-5fb7f93947ca.0" configVersion="81a7575d8babe8578c9b74561c2206d09b035a8a"/>
-		<Metadata name="InformationRegister._СостояниеКарточек.Template.Модуль_которыйПоправилИОтдалИИдляДоработки" id="31dafad7-5c1f-453c-9651-7f71c0911ffc" configVersion="161fc99703bb64d2e86f1fa3f841b06859a486c2"/>
-		<Metadata name="InformationRegister._СостояниеКарточек.Template.Модуль_которыйПоправилИОтдалИИдляДоработки.Template" id="31dafad7-5c1f-453c-9651-7f71c0911ffc.0" configVersion="a6afaa5ff34ae31bd777c31234affac571095c7e"/>
-		<Metadata name="InformationRegister._СостояниеКарточек.Template.Промт_" id="90380de5-0f31-45f7-abd3-e6525a287fd7" configVersion="785e138460538bb69b254c35403855c7ed53723a"/>
-		<Metadata name="InformationRegister._СостояниеКарточек.Template.Промт_ПолучитьСостояние" id="c39e1d43-cb33-4df8-936c-1b1b070998f9" configVersion="4636d6210591943c167615f1bb04a06a7b9f31b6"/>
-		<Metadata name="InformationRegister._СостояниеКарточек.Template.Промт_ПолучитьСостояние.Template" id="c39e1d43-cb33-4df8-936c-1b1b070998f9.0" configVersion="3bef82c894e075d8521e725bae15d360edcb767c"/>
 		<Metadata name="Language.Русский" id="a16f6f10-9e60-4138-96ba-35f8b3cea5ad" configVersion="d0dd0092b2ac1455ce96173116ef7d19dd67f102"/>
 		<Metadata name="Role._PrcM_БазовыеПрава" id="85a6ac86-3544-45da-b436-c7646865f9f1" configVersion="999c731cd386919e16f1b99e358428ea385a778c"/>
 		<Metadata name="Role._PrcM_БазовыеПрава.Rights" id="85a6ac86-3544-45da-b436-c7646865f9f1.0" configVersion="6624f54ea6a2ca20a3e097112eb8c606e467bf43"/>

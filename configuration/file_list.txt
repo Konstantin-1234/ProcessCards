@@ -1,4 +1,4 @@
-﻿Время загрузки в репозиторий 16.12.2026 18:12:47 - Victoria
+﻿Время загрузки в репозиторий 17.12.2026 12:20:24 - Isabella
 configuration/Catalogs/_ВидыКарточек.xml
 configuration/Catalogs/_ВидыКарточек/Forms/ФормаЭлемента.xml
 configuration/Catalogs/_ВидыКарточек/Forms/ФормаЭлемента/Ext/Form.xml
@@ -107,18 +107,6 @@ configuration/InformationRegisters/_ИсточникиФункциональны
 configuration/InformationRegisters/_СостояниеКарточек.xml
 configuration/InformationRegisters/_СостояниеКарточек/Ext/ManagerModule.bsl
 configuration/InformationRegisters/_СостояниеКарточек/Ext/RecordSetModule.bsl
-configuration/InformationRegisters/_СостояниеКарточек/Templates/_СтарыйМодульРС_РеквизитыКарточек_Рабочий.xml
-configuration/InformationRegisters/_СостояниеКарточек/Templates/_СтарыйМодульРС_РеквизитыКарточек_Рабочий/Ext/Template.txt
-configuration/InformationRegisters/_СостояниеКарточек/Templates/Модуль_которыйПоправилИОтдалИИдляДоработки.xml
-configuration/InformationRegisters/_СостояниеКарточек/Templates/Модуль_которыйПоправилИОтдалИИдляДоработки/Ext/Template.txt
-configuration/InformationRegisters/_СостояниеКарточек/Templates/Модуль_ПолученныйОтИИ.xml
-configuration/InformationRegisters/_СостояниеКарточек/Templates/Модуль_ПолученныйОтИИ/Ext/Template.txt
-configuration/InformationRegisters/_СостояниеКарточек/Templates/Модуль_Правка.xml
-configuration/InformationRegisters/_СостояниеКарточек/Templates/Модуль_Правка/Ext/Template.txt
-configuration/InformationRegisters/_СостояниеКарточек/Templates/Промт_.xml
-configuration/InformationRegisters/_СостояниеКарточек/Templates/Промт_ПолучитьСостояние.xml
-configuration/InformationRegisters/_СостояниеКарточек/Templates/Промт_ПолучитьСостояние/Ext/Template.xml
-configuration/InformationRegisters/_СостояниеКарточек/Templates/Промт_ПолучитьСостояние/Ext/Template/ru.html
 configuration/Languages/Русский.xml
 configuration/Roles/_PrcM_БазовыеПрава.xml
 configuration/Roles/_PrcM_БазовыеПрава/Ext/Rights.xml
